@@ -1,0 +1,7 @@
+gradio
+groq
+yfinance
+requests
+vaderSentiment
+pandas
+numpy
